@@ -1,0 +1,12 @@
+node_modules
+dist
+.cache
+.vite
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Release zips (upload via GitHub Releases instead)
+*.zip
